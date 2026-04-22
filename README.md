@@ -1,7 +1,5 @@
 # Practica_face_recognition
 Pipeline de reconocimiento facial en Python que integra detección, codificación y comparación de rostros mediante face_recognition, orientado a identificación biométrica en entornos controlados.
-Perfecto, te dejo el **README ajustado completamente a tu proyecto `Practica_face_recognition`**, manteniendo el mismo nivel, estructura y estilo profesional del anterior:
-
 ---
 
 # Practica_face_recognition
